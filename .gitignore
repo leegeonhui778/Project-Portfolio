@@ -1,0 +1,127 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 데이터 / 모델
+*.mp4
+*.avi
+*.pth
+*.h5
+
+# VS Code
+.vscode/
+
+# OS 파일
+.DS_Store
+Thumbs.db
+# 가상환경
+myenv/
+venv/
+yolo/
+yolo310/
+base/
+
+# 데이터셋 / 결과
+dataset/
+runs/
+results/
+license_plate_results/
+yolo_training/
+
+# 결과 파일
+*.csv
+*.png
+*.jpg
+*.json
+*.txt
+
+# 학습 산출물
+*.pt
+*.onnx
+
+# 캐시
+__pycache__/
+*.pyc
+# =====================
+# Environment
+# =====================
+venv/
+myenv/
+yolo/
+yolo310/
+base/
+
+# =====================
+# Data / Results
+# =====================
+dataset/
+runs/
+results/
+license_plate_results/
+yolo_training/
+
+# =====================
+# Large binary files
+# =====================
+*.pt
+*.onnx
+*.pkl
+*.npz
+*.joblib
+*.fbx
+*.mov
+*.mp4
+*.avi
+
+# =====================
+# Logs / outputs
+# =====================
+*.csv
+*.json
+*.txt
+*.png
+*.jpg
+
+# =====================
+# Node / Frontend
+# =====================
+node_modules/
+dist/
+
+# =====================
+# Python
+# =====================
+__pycache__/
+*.pyc
+
+# =====================
+# External tools
+# =====================
+labelImg/
+
+
